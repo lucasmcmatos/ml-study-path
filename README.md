@@ -10,7 +10,7 @@ This is a personal study repository and a work in progress. It is not a portfoli
 
 | Level | Folder | Focus | Status |
 | --- | --- | --- | --- |
-| 1. Foundations | [`01-foundations/`](01-foundations/) | Math, statistics, Python, data with pandas, SQL and classic machine learning | In progress |
+| Foundations | [`01-foundations/`](01-foundations/) | Math, statistics, Python, data with pandas, SQL and classic machine learning | In progress |
 | 2 and beyond | Not created yet | Topics such as deep learning and computer vision | Starts when the foundations are solid |
 
 ## How to use this repository
